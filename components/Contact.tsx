@@ -44,11 +44,11 @@ const Contact = () => {
         </Link>
       </div>
 
-      <div className="relative h-56 w-full shrink-0 sm:h-64 sm:w-3/4 md:order-1 md:h-auto md:w-56 lg:w-64">
+      <div className="relative aspect-3/4 w-full max-w-xs shrink-0 md:order-1 md:aspect-auto md:h-auto md:w-56 md:max-w-none lg:w-64">
         <Image
           src="/contactPhoto.jpeg"
           fill
-          sizes="(max-width: 768px) 100vw, 256px"
+          sizes="(max-width: 768px) 320px, 256px"
           alt="Nikodem Karla - fullstack developer from Bielsko-Biala"
           className="rounded-lg object-cover"
         />
