@@ -90,9 +90,9 @@ const Project = ({
           View project
         </Link>
       </div>
-      <div className="hidden w-full shrink-0 lg:block lg:w-64 xl:w-120">
+      <div className="w-full max-w-sm shrink-0 sm:max-w-md lg:w-64 lg:max-w-none xl:w-120">
         <Image
-          className="ml-10 h-auto w-full rounded-xl object-cover"
+          className="h-auto w-full rounded-xl object-cover lg:ml-10"
           src={`/project_showcases/${title}_showcase.png`}
           alt={`${title} project showcase - Nikodem Karla`}
           width={480}

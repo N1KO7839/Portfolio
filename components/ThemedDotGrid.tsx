@@ -5,12 +5,12 @@ import DotGrid from "@/components/ui/DotGrid"
 import type { DotGridProps } from "@/components/ui/DotGrid"
 
 export default function ThemedDotGrid(props: DotGridProps) {
-  const { theme } = useTheme()
+  const { resolvedTheme } = useTheme()
   const [mounted, setMounted] = useState(false)
   // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => setMounted(true), [])
   const baseColor = mounted
-    ? theme === "dark"
+    ? resolvedTheme === "dark"
       ? "#2F293A"
       : "#C8C2CF"
     : "#C8C2CF"

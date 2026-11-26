@@ -6,7 +6,7 @@ import LogoLoop from "./ui/LogoLoop"
 
 const MainText = () => {
   return (
-    <div className="mx-auto mt-16 flex w-xs flex-col gap-4 text-center 2xs:w-2xs xs:w-xs sm:mt-24 sm:w-lg sm:gap-6 sm:text-start md:mt-32 md:w-full md:max-w-2xl lg:mt-48 lg:max-w-3xl xl:max-w-216">
+    <div className="mx-auto mt-24 flex w-full flex-col gap-4 px-6 text-center sm:w-lg sm:gap-6 sm:px-0 sm:text-start md:mt-32 md:w-full md:max-w-2xl lg:mt-48 lg:max-w-3xl xl:max-w-216">
       <h1 className="sr-only">Nikodem Karla - Fullstack and Frontend Developer</h1>
       <DecryptedText
         text="NIKODEM KARLA"

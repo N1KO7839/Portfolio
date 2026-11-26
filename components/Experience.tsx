@@ -24,7 +24,7 @@ export default function Experience() {
   return (
     <div
       id="experience"
-      className="mx-auto mt-40 w-xs px-6 py-10 2xs:w-2xs xs:w-xs sm:mt-60 sm:w-lg sm:py-12 md:mt-100 md:w-full md:max-w-2xl md:py-20 lg:mt-80 lg:max-w-3xl xl:max-w-260 xl:translate-x-16"
+      className="mx-auto mt-40 w-full px-6 py-10 sm:mt-60 sm:w-lg sm:py-12 md:mt-100 md:w-full md:max-w-2xl md:py-20 lg:mt-80 lg:max-w-3xl xl:max-w-260 xl:translate-x-16"
     >
       <div className="relative ml-4">
         <div className="absolute inset-y-0 left-0 border-l-2" />

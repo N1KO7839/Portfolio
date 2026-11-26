@@ -6,13 +6,13 @@ const Contact = () => {
   return (
     <div
       id="contact"
-      className="mx-auto mt-40 flex w-xs flex-col items-center gap-6 px-6 py-12 sm:mt-60 sm:w-lg sm:gap-8 sm:px-8 md:mt-100 md:w-full md:max-w-2xl md:flex-row md:items-stretch md:py-20 lg:mt-60 lg:max-w-3xl lg:px-12 xl:max-w-240"
+      className="mx-auto mt-40 flex w-full flex-col items-center gap-6 px-6 py-12 sm:mt-60 sm:w-lg sm:gap-8 sm:px-8 md:mt-100 md:w-full md:max-w-2xl md:flex-row md:items-stretch md:py-20 lg:mt-60 lg:max-w-3xl lg:px-12 xl:max-w-240"
     >
       <div className="flex flex-col gap-4 sm:gap-5 md:order-2">
         <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl lg:text-5xl">
           Hello!
         </h2>
-        <p className="text-justify text-sm leading-relaxed text-black/75 sm:text-base md:text-lg lg:text-xl dark:text-white/75">
+        <p className="text-left text-sm leading-relaxed text-black/75 sm:text-base md:text-lg lg:text-xl xl:text-justify dark:text-white/75">
           I&apos;m{" "}
           <span className="font-semibold text-black dark:text-white">
             Nikodem Karla, a 17-year-old full-stack developer{" "}

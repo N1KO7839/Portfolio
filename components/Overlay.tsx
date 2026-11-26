@@ -84,8 +84,7 @@ const Overlay = () => {
               </Link>
               <Link
                 href={CV_LINK}
-                target="_blank"
-                rel="noopener noreferrer"
+                download
                 onClick={() => setMenuOpen(false)}
                 className={`flex items-center gap-2 text-xl font-semibold text-black/50 transition-colors hover:text-violet-500 sm:text-2xl dark:text-white/50`}
               >
@@ -114,14 +113,12 @@ const Overlay = () => {
                 />
                 See my location
               </Link>
-              <div className="flex items-center gap-2 text-xl font-semibold text-black/50 sm:text-2xl dark:text-white/50">
-                <ChangeTheme
-                  mounted={mounted}
-                  buttonClassName="transition-all duration-200 hover:scale-110 hover:rotate-12"
-                  imageClassName=""
-                />
-                <h3>Change theme</h3>
-              </div>
+              <ChangeTheme
+                mounted={mounted}
+                label="Change theme"
+                buttonClassName="group/theme flex cursor-pointer items-center gap-2 text-xl font-semibold text-black/50 transition-colors hover:text-violet-500 sm:text-2xl dark:text-white/50"
+                imageClassName="transition-all duration-200 group-hover/theme:scale-110 group-hover/theme:rotate-12"
+              />
 
               <SocialsLinks containerClassName="mt-4 flex items-center gap-5" />
             </div>
@@ -132,8 +129,7 @@ const Overlay = () => {
           <Link
             className="group/cv flex items-center hover:cursor-pointer"
             href={CV_LINK}
-            target="_blank"
-            rel="noopener noreferrer"
+            download
           >
             <span className="translate-x-2 text-sm font-medium text-black/50 opacity-0 transition-all duration-300 group-hover/cv:-translate-x-2 group-hover/cv:opacity-100 lg:text-base xl:text-lg dark:text-white/50">
               Download CV

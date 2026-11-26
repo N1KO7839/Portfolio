@@ -1,7 +1,6 @@
 import { LogoItem } from "@/components/ui/LogoLoop"
 
-export const CV_LINK: string =
-  "https://drive.google.com/file/d/1MFapTh-BjFUjbBeoUeqYh_PcC78rL-iX/view?usp=drive_link"
+export const CV_LINK: string = "/Nikodem_Karla_CV.pdf"
 
 export const LOCATION_LINK: string = ""
 
@@ -139,7 +138,7 @@ export const PROJECTS = [
     description:
       "Jobfi automatically scrapes top Polish job boards to match relevant listings with your exact preferences and deliver personalized email alerts.",
     techstack: [
-      "Typescript",
+      "TypeScript",
       "Nextjs",
       "Tailwind",
       "Python",
@@ -158,7 +157,7 @@ export const PROJECTS = [
     description:
       "Mentingo is a fully customizable white-label enterprise LMS that directly converts corporate knowledge into interactive courses and trains employees via immersive AI simulations.",
     techstack: [
-      "Typescript",
+      "TypeScript",
       "React",
       "Tailwind",
       "NestJS",
@@ -175,7 +174,7 @@ export const PROJECTS = [
     title: "HireAI",
     description:
       "HireAI is an interactive AI web app that thoroughly prepares you for job interviews by automatically generating highly relevant questions and providing actionable hints.",
-    techstack: ["Typescript", "React", "Tailwind", "Nodejs", "Express"],
+    techstack: ["TypeScript", "React", "Tailwind", "Nodejs", "Express"],
     link: "https://github.com/N1KO7839/HireAI",
     created: true,
     imageClassName: "h-13",

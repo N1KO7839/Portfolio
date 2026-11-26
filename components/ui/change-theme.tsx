@@ -6,28 +6,32 @@ interface changeThemeProps {
   mounted: boolean
   buttonClassName: string
   imageClassName: string
+  label?: string
 }
 
 const ChangeTheme = ({
   mounted,
   buttonClassName,
   imageClassName,
+  label,
 }: changeThemeProps) => {
-  const { theme, setTheme } = useTheme()
+  const { resolvedTheme, setTheme } = useTheme()
   return (
     <button
       className={buttonClassName}
       onClick={() =>
-        mounted && (theme == "light" ? setTheme("dark") : setTheme("light"))
+        mounted &&
+        (resolvedTheme === "light" ? setTheme("dark") : setTheme("light"))
       }
     >
       <Image
         className={imageClassName}
         width={26}
         height={26}
-        src={theme === "light" ? "/darkTheme.svg" : "/lightTheme.svg"}
-        alt="Toggle theme"
+        src={resolvedTheme === "light" ? "/darkTheme.svg" : "/lightTheme.svg"}
+        alt={label ? "" : "Toggle theme"}
       />
+      {label && <span>{label}</span>}
     </button>
   )
 }
