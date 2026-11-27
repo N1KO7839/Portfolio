@@ -7,6 +7,7 @@ services:
       - "3000:3000"
     environment:
       - RESEND_API_KEY=${RESEND_API_KEY}
+      - NEXT_PUBLIC_SITE_URL=https://nkarla.dev
 
   tunnel:
     image: cloudflare/cloudflared:latest

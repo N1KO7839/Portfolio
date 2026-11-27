@@ -24,9 +24,12 @@ const contactSchema = z.object({
   website: z.string().optional(),
 })
 
+// The first x-forwarded-for entry comes from the client and can be spoofed
 function getClientIp(request: Request): string {
   return (
-    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown"
+    request.headers.get("cf-connecting-ip") ??
+    request.headers.get("x-forwarded-for")?.split(",").at(-1)?.trim() ??
+    "unknown"
   )
 }
 
@@ -57,8 +60,6 @@ function error(message: string, status: number) {
 
 export async function POST(request: Request) {
   if (!isOriginAllowed(request)) return error("Forbidden.", 403)
-  if (isRateLimited(getClientIp(request)))
-    return error("Too many requests. Please try again later.", 429)
 
   let body: unknown
   try {
@@ -76,20 +77,33 @@ export async function POST(request: Request) {
   const { website, ...raw } = result.data
   if (website) return NextResponse.json({ data: { id: "honeypot" } })
 
+  if (isRateLimited(getClientIp(request)))
+    return error("Too many requests. Please try again later.", 429)
+
   const safe = {
     name: he.encode(raw.name),
     email: he.encode(raw.email),
     message: he.encode(raw.message),
   }
 
-  const { data: emailData, error: sendError } = await getResend().emails.send({
-    ...EMAIL_CONFIG,
-    replyTo: raw.email,
-    subject: `New message from ${raw.name}`,
-    html: contactEmailTemplate(safe),
-  })
+  try {
+    const { data: emailData, error: sendError } = await getResend().emails.send(
+      {
+        ...EMAIL_CONFIG,
+        replyTo: raw.email,
+        subject: `New message from ${raw.name}`,
+        html: contactEmailTemplate(safe),
+      }
+    )
 
-  if (sendError) return error(sendError.message, 500)
+    if (sendError) {
+      console.error("send-email: Resend error", sendError)
+      return error("Couldn't send your message. Please try again later.", 502)
+    }
 
-  return NextResponse.json({ data: emailData })
+    return NextResponse.json({ data: emailData })
+  } catch (err) {
+    console.error("send-email: failed to send", err)
+    return error("Couldn't send your message. Please try again later.", 500)
+  }
 }
