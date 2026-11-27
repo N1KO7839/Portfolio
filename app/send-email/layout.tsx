@@ -3,7 +3,7 @@ import type { Metadata } from "next"
 export const metadata: Metadata = {
   title: "Contact Nikodem Karla",
   description:
-    "Send a message to Nikodem Karla, a fullstack developer from Bielsko-Biala, Poland. Available for freelance work and collaborations.",
+    "Send a message to Nikodem Karla, a fullstack developer from Bielsko-Biala, Poland. Available for internships and part-time work.",
   openGraph: {
     title: "Contact Nikodem Karla - Fullstack Developer",
     description:

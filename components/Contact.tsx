@@ -15,7 +15,7 @@ const Contact = () => {
         <p className="text-left text-sm leading-relaxed text-black/75 sm:text-base md:text-lg lg:text-xl xl:text-justify dark:text-white/75">
           I&apos;m{" "}
           <span className="font-semibold text-black dark:text-white">
-            Nikodem Karla, a 17-year-old full-stack developer{" "}
+            Nikodem Karla, an 18-year-old full-stack developer{" "}
           </span>{" "}
           from
           <span className="font-semibold text-black dark:text-white">
@@ -32,7 +32,11 @@ const Contact = () => {
             Higher School of Information Technology and Management
           </span>
           , I&apos;m developing a job board aggregator featuring background
-          scraping and custom notifications.
+          scraping and custom notifications. I&apos;m available for a{" "}
+          <span className="font-semibold text-black dark:text-white">
+            vocational internship in February 2027
+          </span>{" "}
+          and part-time remote or hybrid work afterwards.
         </p>
         <Link href="/send-email" className="mt-4 w-full">
           <Button

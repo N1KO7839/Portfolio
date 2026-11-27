@@ -23,7 +23,7 @@ export default function Page() {
       addressCountry: "PL",
     },
     sameAs: [
-      "https://www.linkedin.com/in/nikodem-karla-b9b55a2a8/",
+      "https://www.linkedin.com/in/nikodem-karla/",
       "https://github.com/N1KO7839",
       "https://www.instagram.com/niko_karlaa/",
     ],
@@ -36,8 +36,18 @@ export default function Page() {
       "PostgreSQL",
       "Docker",
       "Tailwind CSS",
+      "NestJS",
+      "Node.js",
+      "SQLAlchemy",
+      "GitHub Actions",
+      "Linux",
       "Full-stack Development",
       "Front-end Development",
+    ],
+    award: [
+      "1st Place - DigiEduHack (2025)",
+      "Prime Minister's Scholarship (2023/2024, 2025/2026)",
+      "3rd Place - CyberAdvent CTF (2024)",
     ],
     alumniOf: {
       "@type": "EducationalOrganization",
@@ -59,7 +69,7 @@ export default function Page() {
     name: "Nikodem Karla - Portfolio",
     url: "https://nkarla.dev",
     description:
-      "Portfolio of Nikodem Karla, a 17-year-old fullstack developer from Bielsko-Biala, Poland.",
+      "Portfolio of Nikodem Karla, an 18-year-old fullstack developer from Bielsko-Biala, Poland.",
     author: {
       "@type": "Person",
       name: "Nikodem Karla",

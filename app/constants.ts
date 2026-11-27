@@ -57,18 +57,21 @@ export const LOGOS: LogoItem[] = [
 
 export const EXPERIENCES = [
   {
-    title: "High School Intern",
+    title: "Software Developer Intern",
     company: "M87 Technologies",
     period: "19 Jan 2026 - 13 Feb 2026",
     description:
-      "Primarily focused on frontend development, building React interfaces and interactive features like drag-and-drop and an XML invoice viewer. Occasionally helped with backend tasks involving Python APIs and automated testing.",
+      "Engineered and deployed 15+ backend REST API endpoints with FastAPI, SQLAlchemy, and PostgreSQL. Built responsive admin features, drag-and-drop interactions, and an XML invoice parsing tool in Next.js and Tailwind CSS, speeding up invoice review by 40%. Set up automated CI workflows with GitHub Actions on pull requests and wrote unit test suites with Pytest.",
     technologies: [
+      "FastAPI",
+      "SQLAlchemy",
+      "PostgreSQL",
+      "Pytest",
+      "GitHub Actions",
       "Next.js 15",
       "React 19",
       "Tailwind CSS",
       "Wretch",
-      "Python",
-      "FastAPI",
       "aiohttp",
       "PydanticAI",
     ],
@@ -78,12 +81,21 @@ export const EXPERIENCES = [
   {
     title: "1st Place - DigiEduHack",
     company: "Selleo EdTech & HRTech",
-    period: "2025",
+    period: "Nov 2025",
     description:
-      "Won first place at DigiEduHack with a personalized microlearning app for learning programming. Built a system that generates short, customized lessons and code examples based on the user's skill level, interests, and preferred language. Competed against teams creating AI-powered educational tools including multi-agent content generators, gamified quiz systems, and intelligent knowledge bases.",
-    technologies: ["AI", "Microlearning", "EdTech", "Full-stack Development"],
+      "Won first place out of 10+ teams in an open 24-hour EdTech hackathon as team lead and frontend developer, building the MVP in React and TypeScript. Our personalized microlearning app for learning programming generates short, customized lessons and code examples based on the user's skill level, interests, and preferred language.",
+    technologies: ["React", "TypeScript", "AI", "Microlearning", "EdTech"],
     icon: "/experience_icons/award.svg",
     link: "https://www.linkedin.com/posts/dariuszwylon_digieduhack-digitaleducation-hackathons-ugcPost-7394649874731896832-5Q6D?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEoe2ycBroGm_QzQFGkFGXLaW8UYOz7ijtk",
+  },
+  {
+    title: "Prime Minister's Scholarship",
+    company: "Stypendium Prezesa Rady Ministrów",
+    period: "2023/2024 & 2025/2026",
+    description:
+      "Awarded the Prime Minister's Scholarship for the highest GPA in my school in the 2023/2024 and 2025/2026 academic years, ranking #1 in academic performance.",
+    technologies: ["Highest GPA", "Ranked #1 in School"],
+    icon: "/experience_icons/award.svg",
   },
   {
     title: "Free Listener",
@@ -91,27 +103,24 @@ export const EXPERIENCES = [
       "Higher School of Information Technology and Management in Bielsko-Biala",
     period: "Oct 2025 - Present",
     description:
-      "Enrolled as a free listener at the Higher School of Information Technology and Management in Bielsko-Biala, attending advanced university lectures in computer science and software engineering. This selective arrangement allows earning official grades in up to three subjects per semester, bridging high school studies with university-level programming coursework.",
-    technologies: [
-      "Software Engineering",
-      "Computer Science",
-      "Advanced Programming",
-    ],
+      "Enrolled as a free listener at the Higher School of Information Technology and Management in Bielsko-Biala, attending university coursework in software engineering and algorithms. This selective arrangement allows earning official grades in up to three subjects per semester, bridging high school studies with university-level programming coursework.",
+    technologies: ["Software Engineering", "Algorithms", "Computer Science"],
     icon: "/experience_icons/graduateCap.svg",
     link: "https://wsi.edu.pl/",
   },
   {
-    title: "Full-stack Developer Intern",
+    title: "Software Developer Intern",
     company: "Selleo",
-    period: "Jul 2025",
+    period: "Jul 2025 (4 weeks)",
     description:
-      "Gained hands-on commercial experience at age 16 by contributing to Mentingo, a scalable LMS platform built with a modern JavaScript monorepo architecture. Collaborated with senior developers in a production environment, applying full-stack skills across NestJS, React, and PostgreSQL while learning professional development workflows and agile practices.",
+      "Gained hands-on commercial experience at age 16 by contributing to Mentingo, a scalable LMS platform. Developed modular backend services and relational schemas with NestJS and Drizzle ORM, and built and styled 10+ interactive, reusable UI components in React and TypeScript within a 6-person Agile team.",
     technologies: [
       "NestJS",
-      "Vite",
-      "React",
-      "Postgres",
       "Drizzle",
+      "Postgres",
+      "React",
+      "TypeScript",
+      "Vite",
       "Turbo",
       "Figma",
     ],
@@ -119,12 +128,22 @@ export const EXPERIENCES = [
     link: "https://selleo.pl/",
   },
   {
-    title: "High School Student",
-    company: "Private IT Technical School (Prywatne Technikum Informatyczne)",
-    period: "Sep 2023 - Present",
+    title: "3rd Place - CyberAdvent CTF",
+    company: "WSIiZ Cybersecurity Challenge",
+    period: "Dec 2024",
     description:
-      "Studying programming and software development at a specialized IT technical school, with daily hands-on coding alongside core academic subjects. Actively participating in extracurricular workshops and contributing to school tech initiatives to strengthen practical engineering skills.",
-    technologies: ["Programming", "IT Fundamentals", "Software Development"],
+      "Took 3rd place in CyberAdvent, a capture-the-flag cybersecurity competition run by the Higher School of Information Technology and Management in Bielsko-Biala.",
+    technologies: ["CTF", "Cybersecurity"],
+    icon: "/experience_icons/award.svg",
+    link: "https://wsi.edu.pl/",
+  },
+  {
+    title: "Programmer Technician Student",
+    company: "Private IT Technical School (Prywatne Technikum Informatyczne)",
+    period: "Sep 2023 - May 2028 (expected)",
+    description:
+      "4th-year student in the Technik Programista (programmer technician) program at a specialized IT technical school, with daily hands-on coding alongside core academic subjects. Passed the INF.03 vocational exam in web development and databases in June 2026.",
+    technologies: ["Programming", "Software Development", "INF.03 Passed"],
     icon: "/experience_icons/book.svg",
     link: "https://ptibb.edu.pl/index.php/news/",
   },
@@ -136,7 +155,7 @@ export const PROJECTS = [
     logo: "/project_logos/Jobfi_logo.png",
     title: "Jobfi",
     description:
-      "Jobfi automatically scrapes top Polish job boards to match relevant listings with your exact preferences and deliver personalized email alerts.",
+      "Jobfi automatically scrapes Polish tech job boards every day, tracking 500+ offers, and sends personalized email alerts that match your exact preferences.",
     techstack: [
       "TypeScript",
       "Nextjs",

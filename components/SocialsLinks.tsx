@@ -13,7 +13,7 @@ const SocialsLinks = ({
     <div className={containerClassName}>
       <IconLink
         text="Linkedin"
-        link="https://www.linkedin.com/in/nikodem-karla-b9b55a2a8/"
+        link="https://www.linkedin.com/in/nikodem-karla/"
         icon="/socials_icons/linkedin.svg"
         alt="Linkedin link"
         classname={linkClassName}

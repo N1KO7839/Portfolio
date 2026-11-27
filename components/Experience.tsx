@@ -48,14 +48,16 @@ export default function Experience() {
               <div className="space-y-2 pt-2 sm:space-y-3 sm:pt-1">
                 <div className="flex items-center gap-2">
                   <p className="text-base font-medium sm:text-lg">{company}</p>
-                  <Link
-                    href={link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-muted-foreground transition-colors hover:text-foreground"
-                  >
-                    <ExternalLink className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
-                  </Link>
+                  {link && (
+                    <Link
+                      href={link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-muted-foreground transition-colors hover:text-foreground"
+                    >
+                      <ExternalLink className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                    </Link>
+                  )}
                 </div>
                 <div>
                   <h3 className="text-xl font-medium tracking-[-0.01em] sm:text-2xl">
